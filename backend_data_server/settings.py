@@ -114,7 +114,7 @@ USE_I18N = True
 
 USE_TZ = True
 
-API_URL = 'https://jsonplaceholder.typicode.com/posts'
+API_URL = 'https://jsonplaceholder.typicode.com/posts' ##Pendiente de otro cambio
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
