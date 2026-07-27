@@ -26,8 +26,15 @@ SECRET_KEY = 'django-insecure-sg6o454rmm1jm69$0dazr$&b)@mf!x-1ub%rcy6kr=xtg8&&a5
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
+CSRF_TRUSTED_ORIGINS = [
+  "https://localhost:8000",
+  "http://127.0.0.1:8000"
+]
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+  "*",
+]
+
 
 
 # Application definition
@@ -124,3 +131,11 @@ STATIC_URL = 'static/'
 STATICFILES_DIRS = [
     os.path.join(BASE_DIR, STATIC_URL),
 ]
+
+# password superuser = django123 - user:alejo 
+
+# Fallo: acceso sin autenticación
+LOGIN_URL = '/login/'
+
+# Éxito: luego de autenticación exitosa
+LOGIN_REDIRECT_URL = '/'
